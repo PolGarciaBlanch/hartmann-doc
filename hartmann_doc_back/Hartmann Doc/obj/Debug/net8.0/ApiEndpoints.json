@@ -1,0 +1,48 @@
+[
+  {
+    "ContainingType": "Hartmann_Doc.Controllers.EmergencyController",
+    "Method": "GetCAPInformation",
+    "RelativePath": "Emergency/GetCAPInformation",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "Hartmann_Doc.Model.DTO.CAPInformationResponseDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Hartmann_Doc.Controllers.EmergencyController",
+    "Method": "GetEmergencyInformation",
+    "RelativePath": "Emergency/GetEmergencyInformation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Hartmann_Doc.Model.DTO.EmergencyInputDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Hartmann_Doc.Model.DTO.EmergencyResponseDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

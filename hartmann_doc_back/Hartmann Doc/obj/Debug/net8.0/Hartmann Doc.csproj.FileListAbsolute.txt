@@ -1,0 +1,49 @@
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.csproj.AssemblyReference.cache
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.AssemblyInfoInputs.cache
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.AssemblyInfo.cs
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.csproj.CoreCompileInputs.cache
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\appsettings.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Hartmann Doc.staticwebassets.endpoints.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Hartmann Doc.exe
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Hartmann Doc.deps.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Hartmann Doc.runtimeconfig.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Hartmann Doc.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Hartmann Doc.pdb
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\scopedcss\bundle\Hartmann Doc.styles.css
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann.3B42D7F7.Up2Date
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\refint\Hartmann Doc.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.pdb
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\Hartmann Doc.genruntimeconfig.cache
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\ref\Hartmann Doc.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.AI.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\ModelContextProtocol.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\ModelContextProtocol.Core.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\System.Net.ServerSentEvents.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\PalmaLimaAdrian-CLA\REPOS\Hartmann Doc\Hartmann Doc\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

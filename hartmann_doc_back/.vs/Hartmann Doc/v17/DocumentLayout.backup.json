@@ -1,0 +1,400 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\services\\emergencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\services\\emergencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\services\\capservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\services\\capservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\model\\dto\\capinformationinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\model\\dto\\capinformationinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\model\\gemini.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\model\\gemini.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\interfaces\\iemergencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\interfaces\\iemergencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\tool\\emergencytool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\tool\\emergencytool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\tool\\echotool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\tool\\echotool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\hartmann doc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\hartmann doc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\model\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\model\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\model\\dto\\emergencyresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\model\\dto\\emergencyresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\model\\dto\\emergencyinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\model\\dto\\emergencyinputdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\interfaces\\icapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\interfaces\\icapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\model\\capinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\model\\capinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|c:\\users\\palmalimaadrian-cla\\repos\\hartmann doc\\hartmann doc\\model\\dto\\capinformationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DE2A-E617-4C42-A16F-46092CB3DB84}|Hartmann Doc\\Hartmann Doc.csproj|solutionrelative:hartmann doc\\model\\dto\\capinformationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmergencyTool.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Tool\\EmergencyTool.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Tool\\EmergencyTool.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Tool\\EmergencyTool.cs",
+              "RelativeToolTip": "Hartmann Doc\\Tool\\EmergencyTool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:41:07.489Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmergencyService.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Interfaces\\IEmergencyService.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Interfaces\\IEmergencyService.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Interfaces\\IEmergencyService.cs",
+              "RelativeToolTip": "Hartmann Doc\\Interfaces\\IEmergencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:38:12.201Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmergencyService.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Services\\EmergencyService.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Services\\EmergencyService.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Services\\EmergencyService.cs",
+              "RelativeToolTip": "Hartmann Doc\\Services\\EmergencyService.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAHgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:33:50.348Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EchoTool.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Tool\\EchoTool.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Tool\\EchoTool.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Tool\\EchoTool.cs",
+              "RelativeToolTip": "Hartmann Doc\\Tool\\EchoTool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T16:31:21.785Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Program.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Program.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Program.cs",
+              "RelativeToolTip": "Hartmann Doc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T13:33:15.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Hartmann Doc.csproj",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Hartmann Doc.csproj",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Hartmann Doc.csproj",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Hartmann Doc.csproj",
+              "RelativeToolTip": "Hartmann Doc\\Hartmann Doc.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-02T16:30:27.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Hartmann Doc\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\appsettings.Development.json",
+              "RelativeToolTip": "Hartmann Doc\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T13:32:55.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmergencyInputDTO.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\EmergencyInputDTO.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Model\\DTO\\EmergencyInputDTO.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\EmergencyInputDTO.cs",
+              "RelativeToolTip": "Hartmann Doc\\Model\\DTO\\EmergencyInputDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:43:27.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Gemini.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\Gemini.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Model\\Gemini.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\Gemini.cs",
+              "RelativeToolTip": "Hartmann Doc\\Model\\Gemini.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAADwv00AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T13:38:59.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CAPInformationInputDTO.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\CAPInformationInputDTO.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Model\\DTO\\CAPInformationInputDTO.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\CAPInformationInputDTO.cs",
+              "RelativeToolTip": "Hartmann Doc\\Model\\DTO\\CAPInformationInputDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:22:55.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CAPService.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Services\\CAPService.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Services\\CAPService.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Services\\CAPService.cs",
+              "RelativeToolTip": "Hartmann Doc\\Services\\CAPService.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAwwMIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T18:00:28.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICAPService.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Interfaces\\ICAPService.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Interfaces\\ICAPService.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Interfaces\\ICAPService.cs",
+              "RelativeToolTip": "Hartmann Doc\\Interfaces\\ICAPService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T18:01:24.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmergencyResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\EmergencyResponseDTO.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Model\\DTO\\EmergencyResponseDTO.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\EmergencyResponseDTO.cs",
+              "RelativeToolTip": "Hartmann Doc\\Model\\DTO\\EmergencyResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:16:02.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\Patient.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Model\\Patient.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\Patient.cs",
+              "RelativeToolTip": "Hartmann Doc\\Model\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:24:52.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CAPInformationResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\CAPInformationResponseDTO.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Model\\DTO\\CAPInformationResponseDTO.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\DTO\\CAPInformationResponseDTO.cs",
+              "RelativeToolTip": "Hartmann Doc\\Model\\DTO\\CAPInformationResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T12:19:57.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CAPInformation.cs",
+              "DocumentMoniker": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\CAPInformation.cs",
+              "RelativeDocumentMoniker": "Hartmann Doc\\Model\\CAPInformation.cs",
+              "ToolTip": "C:\\Users\\PalmaLimaAdrian-CLA\\REPOS\\Hartmann Doc\\Hartmann Doc\\Model\\CAPInformation.cs",
+              "RelativeToolTip": "Hartmann Doc\\Model\\CAPInformation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T13:49:28.732Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

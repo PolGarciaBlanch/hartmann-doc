@@ -1,0 +1,6 @@
+@Hartmann_Doc_HostAddress = http://localhost:5023
+
+GET {{Hartmann_Doc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
